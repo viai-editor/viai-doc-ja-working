@@ -664,8 +664,8 @@ N はコマンドの前に指定できる省略可能なカウントを示すた
 'completepopup'	  'cpp'     挿入モード補完の情報ポップアップ用のオプション
 'completeslash'	  'csl'	    補完用の 'shellslash' と同様のもの
 'completetimeout' 'cto'     CTRL-N および CTRL-P の初期減衰タイムアウト
-'concealcursor'	  'cocu'    カーソル行で隠蔽可能テキストを隠すかどうか
-'conceallevel'	  'cole'    隠蔽可能テキストを表示するか、または隠すか
+'concealcursor'	  'cocu'    カーソル行で conceal 可能なテキストを隠すかどうか
+'conceallevel'	  'cole'    conceal 可能なテキストを表示するか、または隠すか
 'confirm'	  'cf'	    未保存/読み込み専用のファイルについてどうするかを尋ねる
 'conskey'	  'consk'   コンソールから直接キーを取得する (MS-DOS のみ)
 'copyindent'	  'ci'	    'autoindent' に既存のインデント構造を使わせる
