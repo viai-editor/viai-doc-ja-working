@@ -1,4 +1,4 @@
-*builtin.txt*	For ViAI バージョン 1.0.  Last change: 2026 Nov 28
+*builtin.txt*	For ViAI バージョン 1.0.  Last change: 2026 Dec 09
 
 
 		  VIAI リファレンスマニュアル
@@ -13379,7 +13379,7 @@ all_builtin_terms	全ての組込みターミナルを有効にしてコンパ�
 amiga			AMIGAバージョン
 android			Vim の Android 版。 *android*
 arabic			アラビア語をサポート |Arabic|
-arp			ARPをサポート (Amiga)
+arp			ARP (Amiga) のサポートは削除された。
 autocmd			自動コマンドをサポート (常に true)
 autochdir		'autochdir' をサポート
 autoservername		|clientserver| を自動的に有効化する
