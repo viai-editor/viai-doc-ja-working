@@ -1,4 +1,4 @@
-*various.txt*	For ViAI バージョン 1.0.  Last change: 2026 Sep 30
+*various.txt*	For ViAI バージョン 1.0.  Last change: 2026 Dec 09
 
 
 		  VIAI リファレンスマニュアル
@@ -358,7 +358,7 @@ g8			カーソル下の文字に使用されているバイトの 16 進数の�
 
 							*+feature-list*
    *+acl*		|ACL| サポートを含む
-   *+ARP*		Amiga のみ: ARP サポートを含む
+-  *+ARP*		Amiga ARP サポート (9.2.1505 以降は削除済み)
 H  *+arabic*		|Arabic| 言語サポート
 N  *+autochdir*		'autochdir' オプションのサポート
 T  *+autocmd*		|:autocmd|、自動コマンド。
