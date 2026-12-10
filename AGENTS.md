@@ -99,6 +99,7 @@ viai-editor/viai-doc-ja へ反映する。
   綴りのまま残す。
 - "public"、"protected"、"private" は訳さない (例: 「protected 変数」、
   「public にする」)。
+- "conceal" は訳さない (例: 「conceal されたテキスト」、「conceal 可能」)。
 - "Note that ..." の "Note" は訳さずに残し (ハイライトされるため)、
   「Note 〜ことに注意。」のように訳す。
 - 章見出しの "Rationale" は「設計意図」、行内の "Rationale:" は
