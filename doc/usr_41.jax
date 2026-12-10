@@ -1187,7 +1187,7 @@ quickfix と location リスト:			*quickfix-functions*
 	synIDattr()		構文 ID の特定の属性を得る
 	synIDtrans()		変換された構文 ID を得る
 	synstack()		特定の位置の構文 ID のリストを得る
-	synconcealed()		(構文の) 隠蔽についての情報を得る
+	synconcealed()		(構文の) conceal についての情報を得る
 	diff_hlID()		ある位置の差分モードのハイライト ID を得る
 	matchadd()		ハイライトするパターン ("match") を定義する
 	matchaddpos()		ハイライトする位置のリストを定義する
